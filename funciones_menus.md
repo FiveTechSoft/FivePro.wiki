@@ -1,10 +1,10 @@
 | CLASE ITEM | Descripción | 
-|:---------------| 
+|:---------------|:---------------| 
 | IT_NEW() | Crea un nuevo objeto de la clase ITEM | 
 | IT_DISPLAY() | Muestra en pantalla a un objeto de la clase ITEM |
 
 | CLASE PROMPT MENU | Descripción | 
-|:----------------------| 
+|:----------------------|:---------------| 
 | PRM_NEW() | Crea un nuevo objeto de la clase PROMPT MENU | 
 | PRM_DISPLAY() | Muestra en pantalla a un objeto de la clase PROMPT MENU | 
 | PRM_HILITE() | Muestra el item seleccionado de un objeto PROMPT MENU | 
@@ -17,7 +17,7 @@
 | PRMENU() | Integra todos los métodos de la clase PROMPT MENU |
 
 | CLASE POPUP MENU | Descripción |
-|:---------------------| 
+|:---------------------|:---------------| 
 | POM_NEW() | Crea un nuevo objeto de la clase POPUP MENU | 
 | POM_DISPLAY() | Muestra en pantalla a un objeto de la clase POPUP MENU | 
 | POM_HILITE() | Muestra el item seleccionado de un objeto POPUP MENU | 
@@ -30,7 +30,7 @@
 | POPMENU() | Integra todos los métodos de la clase POPUP MENU |
 
 | CLASE BAR MENU | Descripción |
-|:-------------------| 
+|:-------------------|:---------------| 
 | BAR_NEW() | Crea un nuevo objeto de la clase BAR MENU | 
 | BAR_DISPLAY() | Muestra en pantalla a un objeto de la clase BAR MENU | 
 | BAR_HILITE() | Muestra el item seleccionado de un objeto BAR MENU | 
@@ -43,12 +43,12 @@
 | BAR() | Integra todos los métodos de la clase BAR MENU |
 
 | CLASE COLUMN MENU | Descripción | 
-|:----------------------| 
+|:----------------------|:---------------| 
 | COL_NEW() | Crea un nuevo objeto de la clase COLUMN MENU | 
 | METODOS... | Los mismos que la CLASE POPUP MENU |
 
 | CLASE PULLDOWN MENU | Descripción | 
-|:------------------------| 
+|:------------------------|:---------------| 
 | PDM_NEW() | Crea un nuevo objeto de la clase PULLDOWN MENU | 
 | PDM_DISPLAY() | Muestra en pantalla a un objeto de la clase PULLDOWN MENU | 
 | PDM_HILITE() | Muestra los items seleccionados de un objeto PULLDOWN MENU | 
