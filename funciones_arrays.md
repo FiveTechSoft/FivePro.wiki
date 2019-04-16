@@ -1,5 +1,5 @@
-| Arrays | Funciones para el manejo de arrays | 
-|:-----------|:---------------------------------------| 
+| Nombre | Descripción | 
+|:----------|:--------------------| 
 | A2CHR() | Convierte todos los elementos de un array a tipo cadena | 
 | ACOUNT() | Devuelve el número de elementos de un array multidimensional | 
 | ATREE() | Ejecuta un bloque de código por un array multidimensional | 
